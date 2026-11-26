@@ -9,6 +9,8 @@ config="mixins.codechickenlib.json"
 [[mods]]
 	modId="codechickenlib"
 	displayName="CodeChicken Lib"
+	iconFile="minecraft:textures/item/egg.png"
+	iconBlur=false
 	version="${file.jarVersion}"
 
 	updateJSONURL="https://version-check.covers1624.net/check/?mod=CodeChickenLib&mc=${mc_version}"
